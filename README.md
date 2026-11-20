@@ -1,30 +1,41 @@
-# 🎨 Fundamentos de CSS
+# Fundamentos de CSS
 
-Este repositório contém meus estudos iniciais de CSS, incluindo:
+Repositório de estudos práticos de **CSS**, com exemplos e exercícios sobre propriedades fundamentais para estilização e construção de interfaces web.
 
-- Cores e fontes
-- Propriedades de display
-- Seletores
-- Exercícios práticos
+**[Acessar conteúdo publicado](https://annemoura.github.io/Fundamentos-de-CSS/)** · **[Ver código-fonte](https://github.com/annemoura/Fundamentos-de-CSS)**
 
-## 📁 Estrutura
+## Conteúdos estudados
 
-- `cores-fontes/` → Estudo de cores e tipografia
-- `display/` → Testes com display (block, inline, etc)
-- `exercicio-css/` → Exercícios práticos
-- `seletores/` → Tipos de seletores CSS
+- Cores e fontes.
+- Propriedade `display`.
+- Seletores CSS.
+- Exercícios práticos de estilização.
 
-## 🚀 Objetivo
+## Organização do repositório
 
-Praticar e consolidar fundamentos de CSS para desenvolvimento front-end.
+| Diretório | Conteúdo |
+|---|---|
+| `cores-fontes/` | Estudos de cores e tipografia |
+| `display/` | Testes com `display`, incluindo block e inline |
+| `exercicio-css/` | Exercícios práticos |
+| `seletores/` | Tipos de seletores CSS |
 
-## 🔗Acesse o projeto
+## Tecnologias
 
+- HTML
+- CSS3
 
-https://annemoura.github.io/Fundamentos-de-CSS/
+## Objetivo de aprendizado
 
-## 👩‍💻 Autora
+Praticar e consolidar os fundamentos de CSS, entendendo como seletores e propriedades de estilo controlam a apresentação dos elementos HTML. O repositório funciona como registro da evolução nos estudos de desenvolvimento front-end.
 
-Anne Moura  
-[LinkedIn](https://www.linkedin.com/in/anne-moura-4a4567319)  
-[GitHub](https://github.com/annemoura)
+## Autoria
+
+Desenvolvido por **Anne Moura**, estudante de Ciência da Computação.
+
+- [GitHub](https://github.com/annemoura)
+- [LinkedIn](https://www.linkedin.com/in/aryane-moura-4a4567319/)
+
+---
+
+Repositório de estudos em constante evolução.
